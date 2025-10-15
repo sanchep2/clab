@@ -1,0 +1,27 @@
+name: ceos
+
+  # I added this section  to enable host mode networking 
+  # # ---
+#mgmt:
+  #network: custom_mgmt                # management network name
+  #ipv4-subnet: 172.100.100.0/24       # ipv4 range
+  #network: bridge
+  # ---
+
+topology:
+  nodes:
+    ceos1:
+      kind: ceos
+      image: ceos:4.32.0F
+    ceos2:
+      kind: ceos
+      image: ceos:4.32.0F
+    ztp-server:
+      kind: linux
+      image: alpine:latest
+
+
+
+
+  links:
+    - endpoints: ["ceos1:eth1", "ceos2:eth1"]

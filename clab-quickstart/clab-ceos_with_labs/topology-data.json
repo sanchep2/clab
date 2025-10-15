@@ -1,0 +1,114 @@
+{
+  "name": "ceos_with_labs",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-2cba4b92e8ad",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "mtu": 1500,
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDkvAwQr7Je6PukjQvoRRq6x16eOeRZc89JA/l7ADxalxoBoFwSbIZCniluQ4EKuhX//i33bksGFMudglm9lXlaGrMxwwfgkIWKayER2vNZ5NnktmrwPLu7p0ipnrNvp735cp54uf80VHMftS1EKqbXiVdhMmlZEFeKFFABDxwyKn8VG6SvtNUuvU2PckPGrc/nlUqSYZswR0S6BL2uveMT1LcwEqQ0JC3nXgNIjFMguDmi0lSusnu6Ebg+0fl2lYbxE+ZxlW5mjU79pU7FcFbBGX9B5gvBjixEOaMov5J3uOw8UY+RzEI2OOLuIx3cvDAFIK0W5WHAKNUxoJx4YF93"],
+  "nodes": {
+    "ceos1": {
+      "index": "0",
+      "shortname": "ceos1",
+      "longname": "clab-ceos_with_labs-ceos1",
+      "fqdn": "ceos1.ceos_with_labs.io",
+      "group": "",
+      "labdir": "/home/admin/clab-quickstart/clab-ceos_with_labs/ceos1",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management1",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:81:53:09",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2cba4b92e8ad",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/admin/clab-quickstart/clab-ceos_with_labs/ceos1",
+        "clab-node-longname": "clab-ceos_with_labs-ceos1",
+        "clab-node-name": "ceos1",
+        "clab-node-type": "",
+        "clab-owner": "admin",
+        "clab-topo-file": "/home/admin/clab-quickstart/ceos_with_binds_v2.yml",
+        "containerlab": "ceos_with_labs"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ceos2": {
+      "index": "1",
+      "shortname": "ceos2",
+      "longname": "clab-ceos_with_labs-ceos2",
+      "fqdn": "ceos2.ceos_with_labs.io",
+      "group": "",
+      "labdir": "/home/admin/clab-quickstart/clab-ceos_with_labs/ceos2",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management1",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:86:05:0a",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2cba4b92e8ad",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/admin/clab-quickstart/clab-ceos_with_labs/ceos2",
+        "clab-node-longname": "clab-ceos_with_labs-ceos2",
+        "clab-node-name": "ceos2",
+        "clab-node-type": "",
+        "clab-owner": "admin",
+        "clab-topo-file": "/home/admin/clab-quickstart/ceos_with_binds_v2.yml",
+        "containerlab": "ceos_with_labs"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "ceos1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:49:d6:46",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:b8:33:a2",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ceos1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:96:1e:bf",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:c0:8c:be",
+        "peer": "a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "ceos_3x_arista",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-3754a829c01d",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "mtu": 1500,
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDkvAwQr7Je6PukjQvoRRq6x16eOeRZc89JA/l7ADxalxoBoFwSbIZCniluQ4EKuhX//i33bksGFMudglm9lXlaGrMxwwfgkIWKayER2vNZ5NnktmrwPLu7p0ipnrNvp735cp54uf80VHMftS1EKqbXiVdhMmlZEFeKFFABDxwyKn8VG6SvtNUuvU2PckPGrc/nlUqSYZswR0S6BL2uveMT1LcwEqQ0JC3nXgNIjFMguDmi0lSusnu6Ebg+0fl2lYbxE+ZxlW5mjU79pU7FcFbBGX9B5gvBjixEOaMov5J3uOw8UY+RzEI2OOLuIx3cvDAFIK0W5WHAKNUxoJx4YF93"],
+  "nodes": {
+    "ceos1": {
+      "index": "0",
+      "shortname": "ceos1",
+      "longname": "clab-ceos_3x_arista-ceos1",
+      "fqdn": "ceos1.ceos_3x_arista.io",
+      "group": "",
+      "labdir": "/home/admin/clab-quickstart/clab-ceos_3x_arista/ceos1",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management1",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:81:1c:57",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3754a829c01d",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/admin/clab-quickstart/clab-ceos_3x_arista/ceos1",
+        "clab-node-longname": "clab-ceos_3x_arista-ceos1",
+        "clab-node-name": "ceos1",
+        "clab-node-type": "",
+        "clab-owner": "admin",
+        "clab-topo-file": "/home/admin/clab-quickstart/ceos_3x_arista.yml",
+        "containerlab": "ceos_3x_arista"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ceos2": {
+      "index": "1",
+      "shortname": "ceos2",
+      "longname": "clab-ceos_3x_arista-ceos2",
+      "fqdn": "ceos2.ceos_3x_arista.io",
+      "group": "",
+      "labdir": "/home/admin/clab-quickstart/clab-ceos_3x_arista/ceos2",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management1",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:cc:0a:38",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3754a829c01d",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/admin/clab-quickstart/clab-ceos_3x_arista/ceos2",
+        "clab-node-longname": "clab-ceos_3x_arista-ceos2",
+        "clab-node-name": "ceos2",
+        "clab-node-type": "",
+        "clab-owner": "admin",
+        "clab-topo-file": "/home/admin/clab-quickstart/ceos_3x_arista.yml",
+        "containerlab": "ceos_3x_arista"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ceos3": {
+      "index": "2",
+      "shortname": "ceos3",
+      "longname": "clab-ceos_3x_arista-ceos3",
+      "fqdn": "ceos3.ceos_3x_arista.io",
+      "group": "",
+      "labdir": "/home/admin/clab-quickstart/clab-ceos_3x_arista/ceos3",
+      "kind": "ceos",
+      "image": "ceos:4.32.0F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management1",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "00:1c:73:8d:39:4f",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-3754a829c01d",
+        "clab-node-group": "",
+        "clab-node-kind": "ceos",
+        "clab-node-lab-dir": "/home/admin/clab-quickstart/clab-ceos_3x_arista/ceos3",
+        "clab-node-longname": "clab-ceos_3x_arista-ceos3",
+        "clab-node-name": "ceos3",
+        "clab-node-type": "",
+        "clab-owner": "admin",
+        "clab-topo-file": "/home/admin/clab-quickstart/ceos_3x_arista.yml",
+        "containerlab": "ceos_3x_arista"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "ceos1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:c6:3d:07",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:a7:fc:f6",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ceos1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:ad:3b:3b",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos3",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:05:b7:57",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ceos2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:f6:fe:2c",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos3",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:6e:d5:16",
+        "peer": "a"
+      }
+    }
+  ]
+}
